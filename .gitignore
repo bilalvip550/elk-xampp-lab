@@ -1,0 +1,10 @@
+# Docker volumes (data) - don't commit these
+es_data/
+# Logstash sincedb files (if any)
+*.sincedb
+# OS files
+.DS_Store
+Thumbs.db
+# Any other temporary files
+*.log
+*.bak
